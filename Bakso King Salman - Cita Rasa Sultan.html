@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<!-- saved from url=(0077)https://fadlanauliaakbar75.github.io/Bakso-king-Salman-yang-cabangnya-3/#menu -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakso King Salman - Cita Rasa Sultan</title>
+    <!-- Google Fonts untuk kesan modern & premium -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./Bakso King Salman - Cita Rasa Sultan_files/css2" rel="stylesheet">
+    
+    <style>
+        /* --- PANDUAN WARNA & RESET --- */
+        :root {
+            --bg-primary: #0a0a0a;     /* Hitam dominan */
+            --bg-secondary: #141414;   /* Hitam agak terang untuk kartu/seksi */
+            --accent-olive: #556B2F;   /* Warna Olive utama */
+            --accent-hover: #6b8e23;   /* Olive saat di-hover */
+            --text-light: #f5f5f5;     /* Teks putih terang */
+            --text-muted: #999999;     /* Teks abu-abu */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* --- NAVBAR --- */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(10, 10, 10, 0.95);
+            border-bottom: 1px solid rgba(85, 107, 47, 0.2);
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .logo {
+            font-size: 1.2rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            color: var(--text-light);
+            text-transform: uppercase;
+        }
+
+        .logo span {
+            color: var(--accent-olive);
+        }
+
+        .nav-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-left: 20px;
+            transition: color 0.3s;
+            letter-spacing: 1px;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-olive);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 120px 20px 60px 20px;
+            background: radial-gradient(circle at center, rgba(85, 107, 47, 0.15) 0%, rgba(10, 10, 10, 1) 70%);
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            animation: fadeIn 1s ease-out;
+        }
+
+        .hero h2 {
+            font-size: 1.5rem;
+            color: var(--accent-olive);
+            font-weight: 400;
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        /* --- BUTTONS --- */
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-olive);
+            color: #000;
+            text-decoration: none;
+            padding: 15px 35px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            border: 2px solid var(--accent-olive);
+        }
+
+        .btn:hover {
+            background-color: var(--accent-hover);
+            border-color: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(85, 107, 47, 0.3);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--text-light);
+            border: 2px solid var(--accent-olive);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--accent-olive);
+            color: #000;
+        }
+
+        /* --- SECTION FORMATTING --- */
+        section {
+            padding: 100px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: var(--accent-olive);
+            margin: 15px auto 0 auto;
+        }
+
+        /* --- ABOUT SECTION --- */
+        .about-box {
+            background-color: var(--bg-secondary);
+            padding: 50px;
+            border-radius: 8px;
+            border: 1px solid rgba(85, 107, 47, 0.1);
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .about-box p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            font-weight: 300;
+        }
+
+        /* --- MENU / PRICELIST SECTION --- */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .menu-item {
+            background-color: var(--bg-secondary);
+            padding: 30px;
+            border-radius: 6px;
+            border-left: 4px solid var(--accent-olive);
+            transition: transform 0.3s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .menu-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 15px;
+        }
+
+        .menu-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .menu-price {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--accent-olive);
+        }
+
+        .menu-desc {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            font-weight: 300;
+        }
+
+        /* --- CONTACT & PAYMENT SECTION --- */
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            background-color: var(--bg-secondary);
+            padding: 50px;
+            border-radius: 8px;
+            border: 1px solid rgba(85, 107, 47, 0.1);
+        }
+
+        .contact-info h3, .payment-info h3 {
+            font-size: 1.3rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            color: var(--text-light);
+        }
+
+        .contact-info p, .payment-info p {
+            color: var(--text-muted);
+            margin-bottom: 15px;
+            font-weight: 300;
+        }
+
+        .contact-info strong, .payment-info strong {
+            color: var(--text-light);
+        }
+
+        .payment-methods {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .method-badge {
+            background-color: rgba(85, 107, 47, 0.2);
+            border: 1px solid var(--accent-olive);
+            padding: 10px 20px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            border-radius: 4px;
+            text-transform: uppercase;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: #050505;
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 1px solid rgba(85, 107, 47, 0.1);
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+
+        footer em {
+            color: var(--accent-olive);
+            font-style: normal;
+        }
+
+        /* --- ANIMASI --- */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* --- RESPONSIVE LAYOUT --- */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero h2 { font-size: 1.2rem; }
+            .nav-links { display: none; } /* Menyembunyikan link di HP untuk kesederhanaan */
+            .contact-container { padding: 30px; }
+            .about-box { padding: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">King<span>Salman</span></div>
+            <nav class="nav-links">
+                <a href="https://fadlanauliaakbar75.github.io/Bakso-king-Salman-yang-cabangnya-3/#beranda">Beranda</a>
+                <a href="https://fadlanauliaakbar75.github.io/Bakso-king-Salman-yang-cabangnya-3/#tentang">Tentang</a>
+                <a href="https://fadlanauliaakbar75.github.io/Bakso-king-Salman-yang-cabangnya-3/#menu">Menu</a>
+                <a href="https://fadlanauliaakbar75.github.io/Bakso-king-Salman-yang-cabangnya-3/#kontak">Pesan</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="beranda" class="hero">
+        <div class="hero-content">
+            <h1>Bakso King Salman</h1>
+            <h2>Kenikmatan Kasta Tertinggi. Harga Tetap Membumi.</h2>
+            <p>Sensasi kaldu gurih yang intens, tekstur daging sapi asli, dan tetelan melimpah dalam satu mangkuk. Hadir di Ciputat Timur untuk mendefinisikan ulang standar rasa bakso Anda.</p>
+            <a href="https://wa.me/6285810643630" target="_blank" class="btn">Pesan Sekarang</a>
+        </div>
+    </section>
+
+    <!-- TENTANG KAMI -->
+    <section id="tentang">
+        <h2 class="section-title">Cita Rasa Sultan di Tangerang Selatan</h2>
+        <div class="about-box">
+            <p>Berlokasi strategis di Ciputat Timur, Tangerang Selatan, Bakso King Salman lahir dari komitmen untuk menyajikan hidangan jalanan favorit Indonesia dengan kualitas premium. Kami memadukan resep rahasia yang kaya rempah dengan pelayanan cepat dan kebersihan ekstra. Nikmati sajian eksklusif tanpa harus merogoh kocek terlalu dalam.</p>
+        </div>
+    </section>
+
+    <!-- PRICELIST / MENU -->
+    <section id="menu">
+        <h2 class="section-title">Menu Pilihan</h2>
+        <div class="menu-grid">
+            
+            <!-- Menu 1 -->
+            <div class="menu-item">
+                <div class="menu-header">
+                    <div class="menu-title">Bakso Tetelan</div>
+                    <div class="menu-price">13k</div>
+                </div>
+                <div class="menu-desc">Bakso urat/halus dengan limpahan tetelan sapi gurih dan kuah kaldu kaya rasa.</div>
+            </div>
+
+            <!-- Menu 2 -->
+            <div class="menu-item">
+                <div class="menu-header">
+                    <div class="menu-title">Mie Ayam</div>
+                    <div class="menu-price">13k</div>
+                </div>
+                <div class="menu-desc">Untaian mi kenyal berpadu dengan bumbu khas rahasia dan taburan ayam kecap melimpah.</div>
+            </div>
+
+            <!-- Menu 3 -->
+            <div class="menu-item">
+                <div class="menu-header">
+                    <div class="menu-title">Mie Ayam Bakso</div>
+                    <div class="menu-price">16k</div>
+                </div>
+                <div class="menu-desc">Kombinasi sempurna dari mi ayam gurih dengan tambahan bakso daging sapi pilihan.</div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- KONTAK & PEMBAYARAN -->
+    <section id="kontak">
+        <h2 class="section-title">Pesan Dengan Mudah</h2>
+        <div class="contact-container">
+            
+            <!-- Info Kontak -->
+            <div class="contact-info">
+                <h3>Hubungi Kami</h3>
+                <p>Lapar tak perlu menunggu. Segera hubungi kami untuk pemesanan <em>dine-in</em>, <em>take-away</em>, atau pesan antar.</p>
+                <p><strong>Lokasi:</strong> Ciputat Timur, Tangerang Selatan</p>
+                <p><strong>WhatsApp:</strong> 0858-1064-3630</p>
+                <a href="https://wa.me/6285810643630" target="_blank" class="btn btn-outline" style="margin-top: 15px;">Hubungi via WhatsApp</a>
+            </div>
+
+            <!-- Metode Pembayaran -->
+            <div class="payment-info">
+                <h3>Metode Pembayaran</h3>
+                <p>Kami menerima berbagai pilihan pembayaran demi kenyamanan bertransaksi Anda:</p>
+                <div class="payment-methods">
+                    <div class="method-badge">Cash / Tunai</div>
+                    <div class="method-badge">QRIS</div>
+                </div>
+                <p style="margin-top: 20px; font-size: 0.85rem;">*Scan QRIS cepat, mendukung seluruh aplikasi e-wallet dan mobile banking.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Bakso King Salman © 2026</p>
+        <p><em>Elegan dalam Rasa, Berani dalam Kualitas.</em></p>
+        <p style="font-size: 0.75rem; color: #555;">Ciputat Timur, Tangerang Selatan.</p>
+    </footer>
+
+
+</body></html>
